@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariachis Mexican Restaurant | Authentic Food & Mariachi Spirit</title>
+    <meta name="description" content="Experience the finest authentic Mexican cuisine at Mariachis Mexican Restaurant. Bold flavors, fresh ingredients, and a rich culinary tradition inspired by the vibrant Charro and Mariachi culture.">
+    <meta name="keywords" content="Mariachis Mexican Restaurant, Mexican food, authentic Mexican cuisine, tacos, burritos, mariachi style, charro, live music, restaurant grill">
+    <link rel="canonical" href="https://mariachismexicanrestaurant.online">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:url" content="https://mariachismexicanrestaurant.online">
+    <meta property="og:title" content="Mariachis Mexican Restaurant | Authentic Mexican Cuisine">
+    <meta property="og:description" content="Experience the finest authentic Mexican cuisine at Mariachis Mexican Restaurant. Bold flavors, fresh ingredients, and a rich culinary tradition inspired by the vibrant Mariachi culture.">
+    <meta property="og:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1781642673/MariachisMexRestLOGO_ooexmb.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://mariachismexicanrestaurant.online">
+    <meta property="twitter:title" content="Mariachis Mexican Restaurant | Authentic Mexican Cuisine">
+    <meta property="twitter:description" content="Experience the finest authentic Mexican cuisine at Mariachis Mexican Restaurant. Bold flavors, fresh ingredients, and a rich culinary tradition.">
+    <meta property="twitter:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1781642673/MariachisMexRestLOGO_ooexmb.png">
+
+    <link rel="icon" id="favicon" type="image/png" href="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_250/v1781642673/MariachisMexRestLOGO_ooexmb.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset and Premium Base Styles */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-primary: #d4a339;       /* Charro Gold (Botonadura) */
+            --color-primary-hover: #bfa02c; /* Burnished Gold */
+            --color-secondary: #a61c1c;     /* Mariachi Moño Red */
+            --color-charro-black: #161515;  /* Deep Black Suit Base */
+            --color-text-dark: #22201e;     /* Off-black for premium readability */
+            --color-text-light: #5c5650;    /* Muted sophisticated gray */
+            --color-white: #ffffff;
+            --color-background: #faf8f5;    /* Warm textured background */
+            --color-footer: #111111;        /* Dark Elegant Charcoal */
+            --font-serif: 'PT Serif', Georgia, serif;
+            --font-sans: 'Open Sans', Arial, sans-serif;
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.05);
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.75;
+            color: var(--color-text-dark);
+            background-color: var(--color-background);
+            /* Motif: Subtle musical notes in background */
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' opacity='0.03'%3E%3Cpath d='M30 40v30c0 5-4 10-10 10s-10-5-10-10 4-10 10-10v-20h20v10H30zM90 20v40c0 5-4 10-10 10s-10-5-10-10 4-10 10-10V30h20v10H90z' fill='%23161515'/%3E%3C/svg%3E");
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+
+        /* Luxury Header & Navbar */
+        .navbar {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            background-color: rgba(250, 248, 245, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            z-index: 1000;
+            padding: 18px 0;
+            box-shadow: 0 2px 0px rgba(212, 163, 57, 0.2), var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex; justify-content: space-between; align-items: center;
+        }
+
+        .navbar-brand {
+            font-family: var(--font-serif);
+            font-size: 24px; font-weight: 700;
+            color: var(--color-charro-black);
+            letter-spacing: 0.5px;
+            display: flex; align-items: center; gap: 12px;
+        }
+
+        /* Nav Brand Sombrero Icon */
+        .brand-icon {
+            width: 32px; height: 32px;
+            fill: none; stroke: var(--color-primary); stroke-width: 2;
+        }
+
+        .nav-menu { display: flex; list-style: none; align-items: center; gap: 36px; }
+
+        .nav-link {
+            font-size: 14px; font-weight: 700; text-transform: uppercase;
+            color: var(--color-charro-black); letter-spacing: 1.5px;
+            position: relative; padding: 4px 0;
+        }
+
+        .nav-link::after {
+            content: ''; position: absolute; bottom: -2px; left: 0;
+            width: 0; height: 2px; background-color: var(--color-secondary);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover { color: var(--color-secondary); }
+        .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+
+        .navbar-toggler {
+            display: none; flex-direction: column; justify-content: space-between;
+            width: 28px; height: 20px; background: none; border: none; cursor: pointer; padding: 0; z-index: 1001;
+        }
+        .toggler-icon {
+            width: 100%; height: 2px; background-color: var(--color-charro-black);
+            transition: var(--transition); transform-origin: left center;
+        }
+
+        /* Hero Section Premium Cinematic */
+        .hero {
+            position: relative; height: 95vh; min-height: 700px;
+            display: flex; align-items: center; justify-content: center;
+            background-image: url('https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_1200/v1777151404/yiebnrm6l10wizbcdbp2.jpg');
+            background-size: cover; background-position: center; background-attachment: fixed;
+            overflow: hidden;
+        }
+
+        /* Dark Charro Suit Vibe Overlay */
+        .hero-overlay {
+            position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(to bottom, rgba(22, 21, 21, 0.7) 0%, rgba(22, 21, 21, 0.4) 50%, rgba(22, 21, 21, 0.85) 100%);
+        }
+
+        /* Floating Musical Notes Animation in Hero */
+        .floating-notes {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none; z-index: 1; overflow: hidden;
+        }
+        .note {
+            position: absolute; color: rgba(212, 163, 57, 0.3); font-size: 28px;
+            animation: floatUp 10s linear infinite; opacity: 0;
+            font-family: Arial, sans-serif; /* For musical symbols */
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) rotate(0deg) scale(0.8); opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { transform: translateY(-100px) rotate(45deg) scale(1.2); opacity: 0; }
+        }
+        .note:nth-child(1) { left: 15%; animation-delay: 0s; font-size: 32px; }
+        .note:nth-child(2) { left: 85%; animation-delay: 3s; font-size: 24px; }
+        .note:nth-child(3) { left: 35%; animation-delay: 6s; font-size: 40px; }
+        .note:nth-child(4) { left: 65%; animation-delay: 1.5s; font-size: 28px; }
+        .note:nth-child(5) { left: 50%; animation-delay: 8s; font-size: 36px; }
+
+        .hero-content {
+            position: relative; z-index: 2; text-align: center;
+            color: var(--color-white); padding: 0 24px; max-width: 950px;
+        }
+
+        .hero-logo {
+            max-height: 150px; width: auto; display: block; margin: 0 auto 10px auto;
+            filter: drop-shadow(0 8px 16px rgba(255, 255, 255, 2.3)); transition: var(--transition);
+        }
+
+        /* Charro Motif - Moño and Botonadura Details */
+        .charro-mono {
+            width: 100%; max-width: 300px; margin: 0 auto 30px auto;
+            display: flex; align-items: center; justify-content: center; gap: 15px;
+        }
+        .charro-mono::before, .charro-mono::after {
+            content: ''; height: 2px; flex-grow: 1;
+            background: linear-gradient(90deg, transparent, var(--color-primary));
+        }
+        .charro-mono::after {
+            background: linear-gradient(90deg, var(--color-primary), transparent);
+        }
+        .mono-icon {
+            width: 50px; height: 30px; fill: var(--color-secondary);
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+        }
+
+        .hero-title {
+            font-family: var(--font-serif); font-size: 72px; font-style: italic; font-weight: 700;
+            margin-bottom: 35px; text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+            letter-spacing: -1px; line-height: 1.1;
+        }
+
+        .hero-buttons {
+            display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 35px;
+        }
+
+        /* Menutech UI styling override */
+        menutech-orders, menutech-reservations, #hero-orders, #hero-reservations {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4) !important;
+            border-radius: 4px !important; transition: var(--transition) !important;
+            border: 1px solid rgba(212, 163, 57, 0.3) !important;
+        }
+        menutech-orders:hover, menutech-reservations:hover {
+            transform: translateY(-4px) !important;
+            box-shadow: 0 10px 25px rgba(212, 163, 57, 0.4) !important;
+            border-color: var(--color-primary) !important;
+        }
+
+        .hero-address {
+            font-size: 16px; font-weight: 600; color: var(--color-primary);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8); display: inline-flex; align-items: center; gap: 10px;
+            background: rgba(22, 21, 21, 0.7); padding: 10px 25px; border-radius: 50px;
+            border: 1px solid rgba(214, 163, 57, 0.4); backdrop-filter: blur(8px);
+        }
+
+        /* Section Titles and Mariachi Icons */
+        .section-title {
+            font-family: var(--font-serif); font-size: 46px; font-style: italic; font-weight: 700;
+            color: var(--color-charro-black); margin-bottom: 15px; letter-spacing: -0.5px;
+        }
+        .section-title.centered { text-align: center; }
+
+        .section-subtitle-container {
+            display: flex; align-items: center; gap: 18px; margin-bottom: 50px;
+        }
+        .section-subtitle-container.centered { justify-content: center; }
+
+        .line-small {
+            width: 60px; height: 2px;
+            background: linear-gradient(90deg, transparent, var(--color-primary));
+        }
+        .section-subtitle-container.centered .line-small:last-child {
+            background: linear-gradient(90deg, var(--color-primary), transparent);
+        }
+
+        .mariachi-ornament {
+            width: 24px; height: 24px; fill: none; stroke: var(--color-secondary); stroke-width: 1.5;
+        }
+
+        .section-subtitle {
+            font-size: 13px; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 4px; color: var(--color-charro-black);
+        }
+
+        /* About Us Premium Section Layout */
+        .about-section { padding: 110px 0; background-color: transparent; position: relative; }
+        
+        .about-grid {
+            display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 70px; align-items: center;
+        }
+        .about-text p {
+            color: var(--color-text-light); margin-bottom: 24px; font-size: 16.5px; line-height: 1.85; text-align: justify;
+        }
+
+        /* Embroidered Jacket Pattern behind images */
+        .about-images {
+            display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; position: relative;
+        }
+        .about-images::before {
+            content: ''; position: absolute;
+            width: 180px; height: 180px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5 Q65 20 80 5 Q95 20 80 35 Q95 50 80 65 Q95 80 80 95 Q65 80 50 95 Q35 80 20 95 Q5 80 20 65 Q5 50 20 35 Q5 20 20 5 Q35 20 50 5 Z' fill='none' stroke='%23d4a339' stroke-width='1.5' stroke-dasharray='3,3'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%23a61c1c' stroke-width='1'/%3E%3C/svg%3E");
+            top: 50%; left: 50%; transform: translate(-50%, -50%);
+            z-index: 1; opacity: 0.5; pointer-events: none;
+        }
+
+        .about-image {
+            width: 100%; height: 400px; object-fit: cover; border-radius: 6px;
+            box-shadow: var(--shadow-md); transition: var(--transition);
+            border: 4px solid var(--color-white); position: relative; z-index: 2;
+        }
+        .about-images img:nth-child(2) { transform: translateY(40px); border-color: var(--color-charro-black); }
+        .about-images img:hover { transform: scale(1.03) translateY(-5px); box-shadow: var(--shadow-lg); border-color: var(--color-primary); }
+        .about-images img:nth-child(2):hover { transform: scale(1.03) translateY(35px); }
+
+        /* Delicious Mexican Food Section (Gallery) */
+        .gallery-section {
+            padding: 110px 0; background-color: var(--color-charro-black);
+            border-top: 2px solid var(--color-primary); border-bottom: 2px solid var(--color-primary);
+        }
+        /* Override titles for dark mode in gallery */
+        #gallery-section .section-title { color: var(--color-white); }
+        #gallery-section .section-subtitle { color: var(--color-primary); }
+        #gallery-section .mariachi-ornament { stroke: var(--color-primary); }
+
+        #gallery-container {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 55px;
+        }
+        .gallery-card {
+            position: relative; overflow: hidden; border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); background: var(--color-charro-black);
+            border: 2px solid rgba(214, 163, 57, 0.2); transition: var(--transition);
+        }
+        .gallery-img {
+            width: 100% !important; aspect-ratio: 4 / 3 !important; object-fit: cover; transition: var(--transition);
+        }
+        .gallery-card:hover { transform: translateY(-8px); border-color: var(--color-primary); }
+        .gallery-card:hover .gallery-img { transform: scale(1.08); opacity: 0.9; }
+
+        /* Info Section - The "Pantalón de Charro" Style */
+        .info-section { padding: 120px 0; position: relative; }
+
+        .info-box {
+            max-width: 1000px; margin: 0 auto; background: var(--color-white);
+            padding: 70px 60px; box-shadow: var(--shadow-lg); border-radius: 8px; position: relative;
+            /* Side borders to mimic Charro Pants */
+            border-left: 35px solid var(--color-charro-black);
+            border-right: 35px solid var(--color-charro-black);
+            overflow: hidden;
+        }
+
+        /* Botonadura (Silver/Gold Buttons on the sides of the pants) */
+        .info-box::before {
+            content: ''; position: absolute; top: 10px; bottom: 10px; left: -22px; width: 10px;
+            background-image: radial-gradient(circle, var(--color-primary) 40%, transparent 45%);
+            background-size: 10px 25px; /* Spacing of buttons */
+            z-index: 10;
+        }
+        .info-box::after {
+            content: ''; position: absolute; top: 10px; bottom: 10px; right: -22px; width: 10px;
+            background-image: radial-gradient(circle, var(--color-primary) 40%, transparent 45%);
+            background-size: 10px 25px;
+            z-index: 10;
+        }
+
+        .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 60px; position: relative; }
+
+        .info-item { text-align: center; padding: 0 15px; position: relative; }
+        .info-item:not(:last-child)::after {
+            content: ''; position: absolute; right: -20px; top: 15%; height: 70%; width: 1px;
+            background: linear-gradient(to bottom, transparent, rgba(214, 163, 57, 0.4), transparent);
+        }
+
+        .info-item-icon {
+            width: 64px; height: 64px; margin: 0 auto 24px auto;
+            background: var(--color-charro-black); border: 2px solid var(--color-primary); border-radius: 50px;
+            display: flex; align-items: center; justify-content: center; color: var(--color-primary);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .info-item h4 {
+            font-family: var(--font-serif); font-size: 24px; font-style: italic; font-weight: 700;
+            color: var(--color-charro-black); margin-bottom: 20px;
+        }
+
+        .info-item p { color: var(--color-text-light); font-size: 16px; line-height: 1.8; white-space: pre-line; }
+
+        /* High-end Styled Footer */
+        .site-footer {
+            background-color: var(--color-footer); padding: 80px 0 40px 0; color: #a19d96;
+            position: relative; border-top: 5px solid var(--color-primary);
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80' opacity='0.05'%3E%3Cpath d='M20 40 Q40 60 60 40 Q40 20 20 40' fill='none' stroke='%23d4a339' stroke-width='2'/%3E%3C/svg%3E");
+        }
+
+        .footer-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 60px; max-width: 900px; margin: 0 auto; }
+        
+        .footer-col { display: flex; flex-direction: column; }
+        .footer-col:last-child { align-items: flex-end; text-align: right; }
+        .footer-col:first-child { align-items: flex-start; text-align: left; }
+
+        .footer-title {
+            font-family: var(--font-serif); font-size: 26px; font-style: italic; font-weight: 700;
+            color: var(--color-primary); margin-bottom: 24px;
+        }
+        .footer-col p { font-size: 15.5px; line-height: 1.8; margin-bottom: 12px; }
+
+        /* Social Icons custom modern micro-interactions */
+        #social-icons { margin-top: 20px; display: flex; gap: 16px; }
+        #social-icons a {
+            display: flex; align-items: center; justify-content: center; width: 46px; height: 46px;
+            background-color: rgba(255, 255, 255, 0.05); border-radius: 50px; color: var(--color-primary);
+            border: 1px solid rgba(214, 163, 57, 0.2); transition: var(--transition);
+        }
+        #social-icons a:hover {
+            color: var(--color-charro-black); background-color: var(--color-primary); border-color: var(--color-primary);
+            transform: translateY(-5px) scale(1.1); box-shadow: 0 8px 20px rgba(212, 163, 57, 0.3);
+        }
+
+        /* Language Toggle design refinement */
+        .lang-selector-container {
+            display: flex; align-items: center; gap: 8px; margin-left: 15px; 
+            border-left: 2px solid rgba(214, 163, 57, 0.3); padding-left: 24px;
+        }
+        .lang-btn {
+            cursor: pointer; font-size: 13px; font-weight: 700; letter-spacing: 1px;
+            transition: var(--transition); padding: 4px 8px; border-radius: 4px;
+        }
+        .lang-btn:hover { background-color: rgba(214, 163, 57, 0.1); }
+
+        /* Responsive Styles Matrix */
+        @media (max-width: 1024px) {
+            .about-grid { grid-template-columns: 1fr; gap: 60px; }
+            .about-images { max-width: 700px; margin: 0 auto; width: 100%; }
+            .info-box { padding: 60px 40px; }
+            .info-grid { gap: 24px; }
+        }
+
+        @media (max-width: 900px) {
+            .hero-title { font-size: 58px; }
+            .info-grid { grid-template-columns: 1fr; gap: 50px; margin-top: 50px; }
+            .info-item:not(:last-child)::after { display: none; }
+            .footer-grid { grid-template-columns: 1fr; gap: 50px; text-align: center; }
+            .footer-col:first-child, .footer-col:last-child { align-items: center; text-align: center; }
+        }
+
+        @media (max-width: 768px) {
+            .navbar { padding: 16px 0; }
+            .navbar-toggler { display: flex; }
+            .nav-menu {
+                position: absolute; top: 100%; left: 0; right: 0; flex-direction: column;
+                background-color: var(--color-white); padding: 35px 24px; gap: 24px;
+                box-shadow: var(--shadow-lg); border-top: 2px solid var(--color-primary);
+                transform: translateY(-120%); opacity: 0; visibility: hidden;
+                transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+            }
+            .nav-menu.active { transform: translateY(0); opacity: 1; visibility: visible; }
+            .lang-selector-container {
+                border-left: none; padding-left: 0; margin-left: 0; margin-top: 10px;
+                border-top: 1px solid rgba(0,0,0,0.06); padding-top: 20px; width: 100%; justify-content: center;
+            }
+            .hero-title { font-size: 44px; }
+            .section-title { font-size: 36px; }
+            .info-box {
+                padding: 45px 24px;
+                border-left: 15px solid var(--color-charro-black);
+                border-right: 15px solid var(--color-charro-black);
+            }
+            .info-box::before { left: -10px; background-size: 6px 20px; width: 6px; }
+            .info-box::after { right: -10px; background-size: 6px 20px; width: 6px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title { font-size: 36px; }
+            .about-images { grid-template-columns: 1fr; gap: 20px; }
+            .about-image { height: 300px; }
+            .about-images img:nth-child(2) { transform: none; }
+            .about-images img:nth-child(2):hover { transform: scale(1.03) translateY(-5px); }
+        }
+
+        /* Refined Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: var(--color-charro-black); }
+        ::-webkit-scrollbar-thumb { background: var(--color-primary); border-radius: 0px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--color-primary-hover); }
+    </style>
+    <script>
+        window.MENU_TECH_STATE = {
+            "lang": "en",
+            "showReservations": false,
+            "showAbout": true,
+            "showPromo": false,
+            "showGallery": true,
+            "showCatering": false,
+            "showInfo": true,
+            "showDelivery": false,
+            "cuid": "847c20b3-23c8-4e92-82cb-ea1666e0ec5a",
+            "ruid": "81010abf-e1bb-4d8b-8379-388aba4c948b",
+            "title": "Mariachis Mexican Restaurant",
+            "logoImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781642673/MariachisMexRestLOGO_ooexmb.png",
+            "heroAddress": "1229 Lancaster Bypass W, Lancaster, SC 29720",
+            "heroImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781642681/jenskuvain-ai-generated-8864803_640_opn6ra.png",
+            "aboutImg1": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781642691/adoproducciones-chili-5798455_640_yxdkji.jpg",
+            "aboutImg2": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781642694/roses_street-tacos-8642943_640_lxr6rs.png",
+            "promoBg": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg",
+            "cateringBg": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg",
+            "deliveryImg": "https://res.cloudinary.com/dzklt0a5u/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg",
+            "gallery": [
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781642742/roses_street-tacos-8642943_640_xirbnf.png",
+                "https://res.cloudinary.com/dzklt0a5u/image/upload/v1781642744/adoproducciones-chili-5798455_640_qurujw.jpg"
+            ],
+            "contact": {
+                "phone": "803-286-9488",
+                "address": "1229 Lancaster Bypass W, Lancaster, SC 29720",
+                "hours": "Monday – Thursday 11:00 AM – 10:00 PM Lunch Specials until 3:00 PM (No lunch specials on Sundays) \nFriday – Saturday 11:00 AM – 11:00 PM Lunch Specials until 3:00 PM \nSunday 11:00 AM – 10:00 PM (No Lunch Specials)"
+            },
+            "socials": [
+                {"platform": "instagram", "url": "https://www.instagram.com/mariachismexicanrest/"},
+                {"platform": "facebook", "url": "https://www.facebook.com/mariachislancastersc"}
+            ],
+            "paragraphs": {
+                "about": "At Mariachis Mexican Restaurant, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.\n\nThe secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.",
+                "promo": "",
+                "catering": "",
+                "delivery": ""
+            },
+            "titles": {
+                "about-title": "We are Mariachis Mexican Restaurant",
+                "about-subtitle": "About Us",
+                "gallery-title": "Delicious Mexican Food",
+                "gallery-subtitle": "Love At First Bite",
+                "info-title": "Information",
+                "info-subtitle": "Visit Us"
+            },
+            "info": {
+                "hours": "Monday – Thursday\n11:00 AM – 10:00 PM\nLunch Specials until 3:00 PM\n(No lunch specials on Sundays)\n\nFriday – Saturday\n11:00 AM – 11:00 PM\nLunch Specials until 3:00 PM\n\nSunday\n11:00 AM – 10:00 PM\n(No Lunch Specials)",
+                "phone": "803-286-9488",
+                "address": "1229 Lancaster Bypass W, Lancaster, SC 29720"
+            }
+        };
+    </script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="navbar-brand" id="nav-brand">
+                <!-- Sombrero Icon in Nav -->
+                <svg class="brand-icon" viewBox="0 0 64 64"><path d="M8 48 C24 56, 40 56, 56 48" /><path d="M20 40 C20 16, 44 16, 44 40" /><path d="M16 48 L20 40" /><path d="M48 48 L44 40" /><path d="M8 48 Q 4 48 4 44 Q 4 40 8 40 L56 40 Q 60 40 60 44 Q 60 48 56 48" /></svg>
+                Mariachis Mexican
+            </a>
+            <button class="navbar-toggler" id="navbar-toggler" aria-label="Toggle navigation">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#gallery-section" class="nav-link">Gallery</a></li>
+                <li class="nav-item lang-selector-container">
+                    <span id="lang-es" class="lang-btn" style="color: var(--color-primary);">ES</span>
+                    <span style="color: rgba(22, 21, 21, 0.2); font-size: 14px;">|</span>
+                    <span id="lang-en" class="lang-btn" style="color: var(--color-text-light);">EN</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="floating-notes">
+            <span class="note">♪</span><span class="note">♫</span><span class="note">♪</span><span class="note">♬</span><span class="note">♪</span>
+        </div>
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_300/v1781642673/MariachisMexRestLOGO_ooexmb.png" id="hero-logo" alt="Mariachis Mexican Restaurant Logo" class="hero-logo" width="160" height="160">
+            </div>
+            
+            <!-- Charro Moño (Bowtie) Motif -->
+            <div class="charro-mono">
+                <svg class="mono-icon" viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 15 C55 5, 85 5, 95 15 C85 25, 60 25, 50 25 C40 25, 15 25, 5 15 C15 5, 45 5, 50 15 Z" />
+                    <circle cx="50" cy="20" r="8" fill="#d4a339"/>
+                </svg>
+            </div>
+
+            <h1 class="hero-title">Mariachis Mexican Restaurant</h1>
+            <div class="hero-buttons">
+                <script src="https://www.fbgcdn.com/embedder/js/ewm2.js"></script>
+                <script src="https://menutech.xyz/menutechUI.min.js"></script>
+
+                <menutech-orders id="hero-orders" cuid="847c20b3-23c8-4e92-82cb-ea1666e0ec5a" ruid="81010abf-e1bb-4d8b-8379-388aba4c948b" background="#d4a339" color="#111111" data-glf-cuid="847c20b3-23c8-4e92-82cb-ea1666e0ec5a" data-glf-ruid="81010abf-e1bb-4d8b-8379-388aba4c948b">
+                </menutech-orders>
+
+                <div id="hero-reservations-wrapper" style="display: none;">
+                    <menutech-reservations id="hero-reservations" cuid="847c20b3-23c8-4e92-82cb-ea1666e0ec5a" ruid="81010abf-e1bb-4d8b-8379-388aba4c948b" background="#a61c1c" color="#ffffff" data-glf-cuid="847c20b3-23c8-4e92-82cb-ea1666e0ec5a" data-glf-ruid="81010abf-e1bb-4d8b-8379-388aba4c948b" data-glf-reservation="true">
+                    </menutech-reservations>
+                </div>
+                <script>setTimeout(() => { if(window.glfBindButtons) window.glfBindButtons(); }, 1000);</script>
+            </div>
+            <p class="hero-address" id="hero-address">
+                <svg style="width:18px;height:18px;fill:currentColor;" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                1229 Lancaster Bypass W, Lancaster, SC 29720
+            </p>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title" id="about-title">We are Mariachis Mexican Restaurant</h2>
+                    <span class="section-subtitle-container">
+                        <span class="line-small"></span>
+                        <!-- Vihuela/Guitarra Mariachi SVG -->
+                        <svg class="mariachi-ornament" viewBox="0 0 24 24"><rect x="10" y="2" width="4" height="10" rx="1"/><path d="M8 12C6 12 4 14 4 17C4 20 7 22 12 22C17 22 20 20 20 17C20 14 18 12 16 12C15 12 14.5 10 14.5 10L9.5 10C9.5 10 9 12 8 12Z"/><circle cx="12" cy="16" r="2" fill="var(--color-primary)"/><path d="M11 2L11 5M13 2L13 5"/></svg>
+                        <span class="section-subtitle" id="about-subtitle">About Us</span>
+                    </span>
+                    <p id="about-p1">At Mariachis Mexican Restaurant, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.</p>
+                    <p id="about-p2">The secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.</p>
+                    <p id="about-p3"></p>
+                </div>
+                <div class="about-images">
+                    <img id="about-img-1" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_600/v1781642691/adoproducciones-chili-5798455_640_yxdkji.jpg" alt="Authentic Mexican Dish" class="about-image" loading="lazy" width="400" height="400">
+                    <img id="about-img-2" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_600/v1781642694/roses_street-tacos-8642943_640_lxr6rs.png" alt="Fresh Tacos" class="about-image" loading="lazy" width="400" height="400">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delicious Mexican Food Section -->
+    <section class="gallery-section" id="gallery-section">
+        <div class="container">
+            <h2 class="section-title centered" id="gallery-title" data-es="Deliciosa Comida Mexicana" data-en="Delicious Mexican Food">Delicious Mexican Food</h2>
+            <span class="section-subtitle-container centered">
+                <span class="line-small"></span>
+                <!-- Sombrero SVG -->
+                <svg class="mariachi-ornament" viewBox="0 0 64 64"><path d="M8 48 C24 56, 40 56, 56 48" /><path d="M20 40 C20 16, 44 16, 44 40" /><path d="M16 48 L20 40" /><path d="M48 48 L44 40" /><path d="M8 48 Q 4 48 4 44 Q 4 40 8 40 L56 40 Q 60 40 60 44 Q 60 48 56 48" /></svg>
+                <span class="section-subtitle" id="gallery-subtitle" data-es="Amor al Primer Bocado" data-en="Love At First Bite">Love At First Bite</span>
+                <span class="line-small"></span>
+            </span>
+            <div id="gallery-container">
+                <!-- Gallery items dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section (Pantalón Charro Motif) -->
+    <section class="info-section" id="info-section">
+        <div class="container">
+            <div class="info-box">
+                <h2 class="section-title centered" id="info-title" data-es="Información" data-en="Information">Information</h2>
+                <span class="section-subtitle-container centered">
+                    <span class="line-small"></span>
+                    <span class="section-subtitle" id="info-subtitle" data-es="Visítanos" data-en="Visit Us">Visit Us</span>
+                    <span class="line-small"></span>
+                </span>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-item-icon">
+                            <svg style="width:28px;height:28px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 20c4.41 0 8-3.59 8-8s-3.59-8-8-8-8 3.59-8 8 3.59 8 8 8zm0-18c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2zm.5 5v5.25l4.5 2.67-.75 1.23L11 13V7h1.5z"/></svg>
+                        </div>
+                        <h4 data-es="Horarios" data-en="Opening Hours">Opening Hours</h4>
+                        <p id="info-hours">Monday - Sunday: 5PM - 10PM</p>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-item-icon">
+                            <svg style="width:28px;height:28px;fill:currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.01-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <h4 data-es="Teléfono" data-en="Phone">Phone</h4>
+                        <p id="info-phone">(044) 359 0173</p>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-item-icon">
+                            <svg style="width:28px;height:28px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <h4 data-es="Dirección" data-en="Address">Address</h4>
+                        <p id="info-address">1229 Lancaster Bypass W, Lancaster, SC 29720</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title" data-es="Contáctanos" data-en="Contact Us">Contact Us</h4>
+                    <p id="footer-address">1229 Lancaster Bypass W, Lancaster, SC 29720</p>
+                    <p id="footer-phone">Phone: (044) 359 0173</p>
+                    <div id="social-icons"></div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-es="Horarios" data-en="Opening Hours">Opening Hours</h4>
+                    <p id="footer-hours">Monday - Sunday: 5PM - 10PM</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 60px; font-size: 14px; color: #a19d96; border-top: 1px solid rgba(214,163,57,0.2); padding-top: 25px; letter-spacing: 0.5px;">
+                © <span id="copyright-year"></span> Mariachis Mexican Restaurant. Powered by <a href="https://menutech.xyz/" target="_blank" style="color: var(--color-primary); font-weight: 700;">Menutech</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* Menutech bilingual and dynamic content logic */
+        const optimizeCloudinaryUrl = (url, options = {}) => {
+            if (!url || typeof url !== 'string' || !url.includes('res.cloudinary.com')) return url;
+            const [baseUrl, hash] = url.split('#');
+            if (!baseUrl.includes('/upload/')) return url;
+            const parts = baseUrl.split('/upload/');
+            let transformations = ['f_auto', 'q_auto'];
+            if (options.width) transformations.push(`w_${options.width}`);
+            if (options.height) transformations.push(`h_${options.height}`);
+            if (options.crop) transformations.push(`c_${options.crop}`);
+            const transformationString = transformations.join(',');
+            const optimizedUrl = `${parts[0]}/upload/${transformationString}/${parts[1]}`;
+            return hash ? `${optimizedUrl}#${hash}` : optimizedUrl;
+        };
+
+        const SOCIAL_ICONS = {
+            instagram: `<svg style="width:22px;height:22px;fill:currentColor" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>`,
+            facebook: `<svg style="width:22px;height:22px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>`,
+            whatsapp: `<svg style="width:22px;height:22px;fill:currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.22 8.22 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.44 0-2.85-.38-4.1-1.11l-.29-.17-3.06.81.82-2.98-.19-.3a8.22 8.22 0 0 1-1.26-4.48c0-4.54 3.7-8.23 8.24-8.23m-3.85 3.09c-.21 0-.45.03-.66.24-.21.21-.81.79-.81 1.94s.84 2.25.96 2.41c.12.16 1.63 2.49 3.96 3.5.55.24 1 .38 1.34.49.56.18 1.07.15 1.48.09.45-.06 1.39-.57 1.58-1.12.2-.55.2-1.02.14-1.12-.06-.1-.21-.16-.45-.27-.24-.12-1.39-.69-1.61-.77-.22-.08-.37-.12-.53.12-.16.24-.61.77-.75.93-.14.16-.27.18-.51.06-.24-.12-.99-.36-1.89-1.16-.7-.62-1.17-1.39-1.31-1.63-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.15.16-.25.24-.42.08-.17.04-.32-.02-.45-.06-.13-.53-1.28-.73-1.75-.19-.48-.39-.41-.53-.42l-.44-.01Z"/></svg>`,
+            twitter: `<svg style="width:22px;height:22px;fill:currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98-3.56-.18-6.73-1.89-8.84-4.48-.37.63-.58 1.37-.58 2.15 0 1.48.75 2.78 1.89 3.55-.7 0-1.36-.21-1.94-.53v.05c0 2.05 1.45 3.78 3.39 4.17-.36.1-.74.15-1.13.15-.27 0-.54-.03-.8-.08.54 1.68 2.11 2.9 3.97 2.93-1.46 1.14-3.29 1.82-5.3 1.82-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23Z"/></svg>`
+        };
+
+        let currentLang = 'en';
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            document.querySelectorAll('[data-es]').forEach(el => {
+                el.textContent = el.getAttribute(`data-${lang}`);
+            });
+
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (!esBtn || !enBtn) return;
+
+            if (lang === 'es') {
+                esBtn.style.color = 'var(--color-primary)';
+                enBtn.style.color = 'var(--color-text-light)';
+            } else {
+                enBtn.style.color = 'var(--color-primary)';
+                esBtn.style.color = 'var(--color-text-light)';
+            }
+        }
+
+        function updateUI(data) {
+            if (!data) return;
+
+            if (data.lang) applyLanguage(data.lang);
+
+            if (data.title) {
+                const brandText = document.getElementById('nav-brand');
+                if (brandText) brandText.innerHTML = `<svg class="brand-icon" viewBox="0 0 64 64"><path d="M8 48 C24 56, 40 56, 56 48" /><path d="M20 40 C20 16, 44 16, 44 40" /><path d="M16 48 L20 40" /><path d="M48 48 L44 40" /><path d="M8 48 Q 4 48 4 44 Q 4 40 8 40 L56 40 Q 60 40 60 44 Q 60 48 56 48" /></svg>` + " " + data.title;
+            }
+
+            if (data.logoImg) {
+                const logo = document.getElementById('hero-logo');
+                const favicon = document.getElementById('favicon');
+                const optimizedLogo = optimizeCloudinaryUrl(data.logoImg, { width: 300 });
+                if (logo) logo.src = optimizedLogo;
+                if (favicon) favicon.href = optimizedLogo;
+            }
+
+            if (data.heroAddress !== undefined) {
+                const addr = document.getElementById('hero-address');
+                if (addr) addr.innerHTML = `<svg style="width:18px;height:18px;fill:currentColor;" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> ` + data.heroAddress;
+            }
+
+            const sections = {
+                'about-section': data.showAbout !== false,
+                'gallery-section': data.showGallery !== false,
+                'info-section': data.showInfo !== false,
+            };
+            Object.keys(sections).forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.style.display = sections[id] ? '' : 'none';
+            });
+
+            const cuid = data.cuid || '';
+            const ruid = data.ruid || '';
+
+            const ordersBtn = document.querySelector('menutech-orders');
+            if (ordersBtn) {
+                const newOrdersBtn = document.createElement('menutech-orders');
+                newOrdersBtn.setAttribute('cuid', cuid);
+                newOrdersBtn.setAttribute('ruid', ruid);
+                newOrdersBtn.setAttribute('background', '#d4a339');
+                newOrdersBtn.setAttribute('color', '#111111');
+                newOrdersBtn.setAttribute('data-glf-cuid', cuid);
+                newOrdersBtn.setAttribute('data-glf-ruid', ruid);
+                ordersBtn.parentNode.replaceChild(newOrdersBtn, ordersBtn);
+            }
+
+            const resWrapper = document.getElementById('hero-reservations-wrapper');
+            if (resWrapper) {
+                resWrapper.style.setProperty('display', (data.showReservations !== false) ? 'inline-block' : 'none', 'important');
+                const resBtn = resWrapper.querySelector('menutech-reservations');
+                if (resBtn) {
+                    const newResBtn = document.createElement('menutech-reservations');
+                    newResBtn.setAttribute('cuid', cuid);
+                    newResBtn.setAttribute('ruid', ruid);
+                    newResBtn.setAttribute('background', '#a61c1c');
+                    newResBtn.setAttribute('color', '#ffffff');
+                    newResBtn.setAttribute('data-glf-cuid', cuid);
+                    newResBtn.setAttribute('data-glf-ruid', ruid);
+                    newResBtn.setAttribute('data-glf-reservation', 'true');
+                    resBtn.parentNode.replaceChild(newResBtn, resBtn);
+                }
+            }
+
+            if (window.glfBindButtons) window.glfBindButtons();
+
+            if (data.heroImg) {
+                const heroSection = document.getElementById('hero-section');
+                if (heroSection) heroSection.style.backgroundImage = `url('${optimizeCloudinaryUrl(data.heroImg, { width: 1200 })}')`;
+            }
+
+            if (data.aboutImg1) {
+                const img = document.getElementById('about-img-1');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg1, { width: 600 });
+            }
+            if (data.aboutImg2) {
+                const img = document.getElementById('about-img-2');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg2, { width: 600 });
+            }
+
+            if (data.info) {
+                const hoursEl = document.getElementById('info-hours');
+                const phoneEl = document.getElementById('info-phone');
+                const addressEl = document.getElementById('info-address');
+
+                if (hoursEl) hoursEl.innerHTML = (data.info.hours || '').replace(/\n/g, '<br>');
+                if (phoneEl) phoneEl.textContent = data.info.phone || '';
+                if (addressEl) addressEl.textContent = data.info.address || '';
+
+                const fHours = document.getElementById('footer-hours');
+                const fPhone = document.getElementById('footer-phone');
+                const fAddress = document.getElementById('footer-address');
+                if (fHours) fHours.innerHTML = (data.info.hours || '').replace(/\n/g, '<br>');
+                if (fPhone) fPhone.textContent = (data.info.phone ? (currentLang === 'es' ? 'Teléfono: ' : 'Phone: ') + data.info.phone : '');
+                if (fAddress) fAddress.textContent = data.info.address || '';
+            }
+
+            if (data.socials) {
+                const container = document.getElementById('social-icons');
+                if (container) {
+                    container.innerHTML = data.socials.map(s => `
+                        <a href="${s.url}" target="_blank">
+                            ${SOCIAL_ICONS[s.platform] || ''}
+                        </a>
+                    `).join('');
+                }
+            }
+
+            if (data.gallery) {
+                const container = document.getElementById('gallery-container');
+                if (container) {
+                    container.innerHTML = data.gallery.map(img => `
+                        <div class="gallery-card">
+                            <img src="${optimizeCloudinaryUrl(img, { width: 600, height: 450, crop: 'fill' })}" class="gallery-img" loading="lazy" width="400" height="300" alt="Authentic Mexican Food">
+                        </div>
+                    `).join('');
+                }
+            }
+
+            if (data.titles) {
+                Object.keys(data.titles).forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.textContent = data.titles[id];
+                });
+            }
+
+            if (data.paragraphs) {
+                const sectionMap = {
+                    about: ['about-p1', 'about-p2', 'about-p3']
+                };
+                Object.keys(data.paragraphs).forEach(sectionKey => {
+                    const content = data.paragraphs[sectionKey] || "";
+                    const segments = content.split('\n\n');
+                    const elementIds = sectionMap[sectionKey];
+                    if (elementIds) {
+                        elementIds.forEach((id, index) => {
+                            const el = document.getElementById(id);
+                            if (el) {
+                                const segment = segments[index] || "";
+                                el.textContent = segment;
+                                el.style.display = segment.trim() === "" ? "none" : "";
+                            }
+                        });
+                    }
+                });
+            }
+        }
+
+        window.addEventListener('message', (event) => {
+            if (event.data.type === 'UPDATE_CONTENT') {
+                updateUI(event.data.data);
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const yearEl = document.getElementById('copyright-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            if (window.MENU_TECH_STATE) {
+                updateUI(window.MENU_TECH_STATE);
+            }
+
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn) esBtn.addEventListener('click', () => applyLanguage('es'));
+            if (enBtn) enBtn.addEventListener('click', () => applyLanguage('en'));
+
+            document.body.addEventListener('click', (e) => {
+                let target = e.target;
+                while (target && target !== document.body) {
+                    if (target.id && (
+                        target.id === 'nav-brand' || target.id === 'hero-logo' ||
+                        target.id === 'hero-section' || target.id === 'hero-orders' ||
+                        target.id === 'hero-reservations' || target.id === 'hero-address' ||
+                        target.id.startsWith('about-') || target.id === 'gallery-container' ||
+                        target.id === 'info-section' || target.id.startsWith('info-') ||
+                        target.id.startsWith('footer-') || target.id === 'social-icons'
+                    )) {
+                        window.parent.postMessage({ type: 'SCROLL_TO', id: target.id }, '*');
+                        break;
+                    }
+                    target = target.parentElement;
+                }
+            });
+        });
+
+        // Navbar Toggle
+        const navbarToggler = document.getElementById('navbar-toggler');
+        const navMenu = document.getElementById('nav-menu');
+
+        navbarToggler.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icons = navbarToggler.querySelectorAll('.toggler-icon');
+            icons.forEach((icon, index) => {
+                if (navMenu.classList.contains('active')) {
+                    if (index === 0) icon.style.transform = 'rotate(45deg) translate(5px, 6px)';
+                    if (index === 1) icon.style.opacity = '0';
+                    if (index === 2) icon.style.transform = 'rotate(-45deg) translate(5px, -6px)';
+                } else {
+                    icon.style.transform = 'none';
+                    icon.style.opacity = '1';
+                }
+            });
+        });
+
+        // Navbar Scroll
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.style.padding = '12px 0';
+                navbar.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
+            } else {
+                navbar.style.padding = '18px 0';
+                navbar.style.boxShadow = '0 2px 0px rgba(212, 163, 57, 0.2), var(--shadow-sm)';
+            }
+        });
+
+        // Scroll Animations
+        const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(40px)';
+            section.style.transition = 'opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+            observer.observe(section);
+        });
+
+        document.querySelector('.hero').style.opacity = '1';
+        document.querySelector('.hero').style.transform = 'translateY(0)';
+    </script>
+</body>
+</html>
